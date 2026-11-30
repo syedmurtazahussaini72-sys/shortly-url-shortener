@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #24233c;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 11%, rgba(232, 224, 255, 0.62), transparent 34rem),
+    #f7f8fc;
+}
+
+button, input { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+
+.page-shell { width: min(100% - 48px, 1000px); margin: 0 auto; }
+.topbar { height: 88px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font: 800 21px "Manrope", sans-serif; letter-spacing: -1px; }
+.brand-mark { width: 31px; height: 31px; display: grid; place-items: center; color: white; border-radius: 10px; background: #7154d9; font-size: 19px; font-style: italic; }
+.topbar-note { color: #77778b; font-size: 12px; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin: 0 7px 1px 0; border-radius: 50%; background: #58bb91; }
+
+.hero { padding: 49px 0 0; text-align: center; }
+.eyebrow, .section-kicker { color: #7658d7; font-size: 10px; font-weight: 700; letter-spacing: 1.55px; }
+.sparkle { margin-right: 5px; font-size: 14px; }
+h1 { margin: 19px 0 14px; font: 800 clamp(38px, 6vw, 58px)/1.12 "Manrope", sans-serif; letter-spacing: -3.4px; }
+h1 span { color: #7457d5; }
+.hero-copy { max-width: 490px; margin: 0 auto; color: #77778b; font-size: 14px; line-height: 1.75; }
+.shortener-card { max-width: 730px; margin: 35px auto 0; padding: 25px 27px 0; border: 1px solid #eeedf4; border-radius: 17px; background: rgba(255,255,255,.92); box-shadow: 0 14px 40px rgba(49, 42, 91, .07); text-align: left; }
+.shortener-card label { display: block; margin: 0 0 10px; color: #4a4962; font-size: 12px; font-weight: 700; }
+.input-row { display: flex; align-items: center; min-height: 55px; padding: 5px; border: 1px solid #e8e7ef; border-radius: 10px; background: #fff; }
+.link-icon { width: 38px; color: #9c9aaa; font-size: 20px; text-align: center; transform: rotate(-35deg); }
+.input-row input { flex: 1; min-width: 0; height: 41px; border: 0; outline: none; color: #34334d; font-size: 13px; }
+.input-row input::placeholder { color: #a7a6b3; }
+.input-row button, .copy-button { border: 0; border-radius: 8px; background: #7154d9; color: white; font-size: 12px; font-weight: 700; transition: background .15s, transform .15s; }
+.input-row button { align-self: stretch; padding: 0 18px; }
+.input-row button:hover, .copy-button:hover { background: #5f43c6; }
+.input-row button:active, .copy-button:active { transform: scale(.98); }
+.input-row button:disabled { opacity: .7; cursor: wait; }
+.card-footer { display: flex; gap: 24px; padding: 17px 2px 18px; color: #8c8b9b; font-size: 10px; }
+.tiny-check { margin-right: 5px; color: #59b78d; font-weight: 700; }
+.message { margin: 13px 0 0; font-size: 12px; }
+.error-message { color: #c24e62; }
+.result-card { display: flex; align-items: center; gap: 12px; margin-top: 17px; padding: 13px; border: 1px solid #e2dcfa; border-radius: 10px; background: #faf9ff; }
+.result-icon { flex: 0 0 27px; height: 27px; display: grid; place-items: center; border-radius: 50%; background: #e9e3ff; color: #7053d3; font-size: 13px; font-weight: 700; }
+.result-content { display: grid; flex: 1; gap: 3px; min-width: 0; }
+.result-label { color: #8884a0; font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+.result-url { overflow: hidden; color: #6548c7; font-size: 13px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.copy-button { padding: 9px 13px; white-space: nowrap; }
+.trust-note { margin: 16px 0 0; color: #9291a0; font-size: 10px; }
+.lock-icon { margin-right: 5px; color: #8b79c9; }
+
+.links-section { max-width: 730px; margin: 61px auto 0; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid #e9e8ef; }
+.section-kicker { font-size: 9px; letter-spacing: 1.25px; }
+.section-heading h2 { margin: 6px 0 0; font: 700 20px "Manrope", sans-serif; letter-spacing: -.5px; }
+.link-count { padding: 5px 9px; border-radius: 20px; background: #eeebfb; color: #7053d3; font-size: 10px; font-weight: 700; }
+.empty-state { padding: 26px 0; color: #9291a0; font-size: 12px; text-align: center; }
+.link-row { display: flex; align-items: center; gap: 13px; min-height: 67px; border-bottom: 1px solid #e9e8ef; }
+.link-row-icon { flex: 0 0 32px; height: 32px; display: grid; place-items: center; border-radius: 9px; background: #efedfb; color: #7356d5; font-size: 17px; }
+.link-details { display: grid; flex: 1; min-width: 0; gap: 5px; }
+.link-details > a { overflow: hidden; color: #6146c2; font-size: 12px; font-weight: 700; text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+.link-details > a:hover { text-decoration: underline; }
+.link-details > span { overflow: hidden; color: #8d8c9a; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.row-copy { padding: 7px 11px; border: 1px solid #e7e5ef; border-radius: 7px; background: white; color: #65647a; font-size: 10px; }
+.row-copy:hover { border-color: #b7a9ed; color: #6548c7; }
+.footer { padding: 39px 0 28px; color: #a2a1ad; font-size: 10px; text-align: center; }
+.footer span { padding-left: 4px; color: #8269d9; }
+
+@media (max-width: 600px) {
+  .page-shell { width: min(100% - 32px, 1000px); }
+  .topbar { height: 70px; }
+  .topbar-note { font-size: 10px; }
+  .hero { padding-top: 39px; }
+  h1 { letter-spacing: -2px; }
+  .hero-copy { max-width: 380px; font-size: 13px; }
+  .shortener-card { margin-top: 27px; padding: 21px 16px 0; }
+  .input-row { flex-wrap: wrap; padding: 6px; }
+  .input-row input { font-size: 12px; }
+  .input-row button { flex-basis: 100%; height: 42px; margin-top: 5px; }
+  .card-footer { gap: 15px; font-size: 9px; }
+  .links-section { margin-top: 48px; }
+}
